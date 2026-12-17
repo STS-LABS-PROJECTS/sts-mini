@@ -1,0 +1,1 @@
+{"fs":48000,"seconds":1.2,"settings":{"nzon":1,"pink":1,"fbon":1,"fbv":80,"mamt":60,"mmix":30,"oscm":1,"film":1,"drift":100},"events":[{"t":0.05,"on":40,"vel":127},{"t":0.3,"cc":[1,90]},{"t":0.9,"off":40}]}

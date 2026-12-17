@@ -1,0 +1,47 @@
+{
+ "adsr-12db.json": {
+  "samples": 115200,
+  "rms": 0.1340508057,
+  "peak": 0.4248903591
+ },
+ "fx-delay-tempo.json": {
+  "samples": 192000,
+  "rms": 0.2272655887,
+  "peak": 0.6911810772
+ },
+ "glide-legato-bend.json": {
+  "samples": 144000,
+  "rms": 0.1396034569,
+  "peak": 0.4235038552
+ },
+ "init-note.json": {
+  "samples": 115200,
+  "rms": 0.1332825044,
+  "peak": 0.4235038552
+ },
+ "noise-fb-mod.json": {
+  "samples": 115200,
+  "rms": 0.2531600835,
+  "peak": 0.7762173196
+ },
+ "self-osc.json": {
+  "samples": 115200,
+  "rms": 0.03553184872,
+  "peak": 0.1223496626
+ },
+ "sr44.json": {
+  "samples": 105840,
+  "rms": 0.1061073924,
+  "peak": 0.3237159672
+ },
+ "sr96.json": {
+  "samples": 230400,
+  "rms": 0.1078907044,
+  "peak": 0.3512961144
+ },
+ "waves.json": {
+  "samples": 115200,
+  "rms": 0.2233738145,
+  "peak": 0.672745416
+ }
+}

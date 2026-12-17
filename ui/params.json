@@ -1,0 +1,485 @@
+[
+ {
+  "name": "g_tune",
+  "min": -12,
+  "max": 12,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_glide",
+  "min": 0,
+  "max": 100,
+  "init": 30,
+  "step": 0.01
+ },
+ {
+  "name": "g_glon",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_mmix",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_mamt",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_lfor",
+  "min": 0,
+  "max": 100,
+  "init": 55,
+  "step": 0.01
+ },
+ {
+  "name": "g_oscm",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_film",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_legato",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_r1",
+  "min": 0,
+  "max": 5,
+  "init": 3,
+  "step": 1
+ },
+ {
+  "name": "g_w1",
+  "min": 0,
+  "max": 5,
+  "init": 2,
+  "step": 1
+ },
+ {
+  "name": "g_r2",
+  "min": 0,
+  "max": 5,
+  "init": 3,
+  "step": 1
+ },
+ {
+  "name": "g_w2",
+  "min": 0,
+  "max": 5,
+  "init": 2,
+  "step": 1
+ },
+ {
+  "name": "g_d2",
+  "min": -7,
+  "max": 7,
+  "init": 0.08,
+  "step": 0.01
+ },
+ {
+  "name": "g_r3",
+  "min": 0,
+  "max": 5,
+  "init": 2,
+  "step": 1
+ },
+ {
+  "name": "g_w3",
+  "min": 0,
+  "max": 5,
+  "init": 4,
+  "step": 1
+ },
+ {
+  "name": "g_d3",
+  "min": -7,
+  "max": 7,
+  "init": -0.05,
+  "step": 0.01
+ },
+ {
+  "name": "g_o3kbd",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_v1",
+  "min": 0,
+  "max": 100,
+  "init": 100,
+  "step": 0.01
+ },
+ {
+  "name": "g_on1",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_v2",
+  "min": 0,
+  "max": 100,
+  "init": 80,
+  "step": 0.01
+ },
+ {
+  "name": "g_on2",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_v3",
+  "min": 0,
+  "max": 100,
+  "init": 60,
+  "step": 0.01
+ },
+ {
+  "name": "g_on3",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_nzv",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_nzon",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_pink",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_fbv",
+  "min": 0,
+  "max": 100,
+  "init": 40,
+  "step": 0.01
+ },
+ {
+  "name": "g_fbon",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_cut",
+  "min": 0,
+  "max": 100,
+  "init": 45,
+  "step": 0.01
+ },
+ {
+  "name": "g_emph",
+  "min": 0,
+  "max": 100,
+  "init": 30,
+  "step": 0.01
+ },
+ {
+  "name": "g_cont",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_kb1",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_kb2",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_ftype",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_fa",
+  "min": 0,
+  "max": 100,
+  "init": 15,
+  "step": 0.01
+ },
+ {
+  "name": "g_fd",
+  "min": 0,
+  "max": 100,
+  "init": 45,
+  "step": 0.01
+ },
+ {
+  "name": "g_fsus",
+  "min": 0,
+  "max": 100,
+  "init": 35,
+  "step": 0.01
+ },
+ {
+  "name": "g_fr",
+  "min": 0,
+  "max": 100,
+  "init": 45,
+  "step": 0.01
+ },
+ {
+  "name": "g_aa",
+  "min": 0,
+  "max": 100,
+  "init": 5,
+  "step": 0.01
+ },
+ {
+  "name": "g_ad",
+  "min": 0,
+  "max": 100,
+  "init": 45,
+  "step": 0.01
+ },
+ {
+  "name": "g_asus",
+  "min": 0,
+  "max": 100,
+  "init": 90,
+  "step": 0.01
+ },
+ {
+  "name": "g_ar",
+  "min": 0,
+  "max": 100,
+  "init": 30,
+  "step": 0.01
+ },
+ {
+  "name": "g_dsw",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_envt",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_octave",
+  "min": 0,
+  "max": 3,
+  "init": 2,
+  "step": 1
+ },
+ {
+  "name": "g_vol",
+  "min": 0,
+  "max": 100,
+  "init": 20,
+  "step": 0.01
+ },
+ {
+  "name": "g_drift",
+  "min": 0,
+  "max": 100,
+  "init": 30,
+  "step": 0.01
+ },
+ {
+  "name": "g_velg",
+  "min": 0,
+  "max": 100,
+  "init": 30,
+  "step": 0.01
+ },
+ {
+  "name": "g_velf",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_velc",
+  "min": 0,
+  "max": 100,
+  "init": 30,
+  "step": 0.01
+ },
+ {
+  "name": "g_bendr",
+  "min": 1,
+  "max": 12,
+  "init": 2,
+  "step": 1
+ },
+ {
+  "name": "g_drvon",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_drv",
+  "min": 0,
+  "max": 100,
+  "init": 35,
+  "step": 0.01
+ },
+ {
+  "name": "g_drvtone",
+  "min": 0,
+  "max": 100,
+  "init": 55,
+  "step": 0.01
+ },
+ {
+  "name": "g_choon",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_chorate",
+  "min": 0,
+  "max": 100,
+  "init": 30,
+  "step": 0.01
+ },
+ {
+  "name": "g_chodepth",
+  "min": 0,
+  "max": 100,
+  "init": 45,
+  "step": 0.01
+ },
+ {
+  "name": "g_chomix",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_dlyon",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_dlydiv",
+  "min": 0,
+  "max": 7,
+  "init": 4,
+  "step": 1
+ },
+ {
+  "name": "g_dlyfb",
+  "min": 0,
+  "max": 100,
+  "init": 35,
+  "step": 0.01
+ },
+ {
+  "name": "g_dlymix",
+  "min": 0,
+  "max": 100,
+  "init": 25,
+  "step": 0.01
+ },
+ {
+  "name": "g_dlytone",
+  "min": 0,
+  "max": 100,
+  "init": 55,
+  "step": 0.01
+ },
+ {
+  "name": "g_dlypp",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_revon",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_revsize",
+  "min": 0,
+  "max": 100,
+  "init": 45,
+  "step": 0.01
+ },
+ {
+  "name": "g_revdamp",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_revmix",
+  "min": 0,
+  "max": 100,
+  "init": 22,
+  "step": 0.01
+ }
+]
